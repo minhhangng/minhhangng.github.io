@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a postdoctoral fellow at Tel Aviv University, working with Shay Solomon. I received my Ph.D. from Universite Paris Cite under the supervision of Pierre Fraigniaud and Mikael Rabie. Prior to that, I completed the Master’s Program in Computer Science [MPRI](https://mpri-master.ens.fr/doku.php?id=start), and obtained my Bachelor’s degree in Mathematics from [Hanoi National University of Education](https://english.hnue.edu.vn). This is my [CV](files/CV_Dec26.pdf).
+I am a postdoctoral fellow at [Tel Aviv University](https://www.tau.ac.il), working with [Shay Solomon](https://sites.google.com/site/soloshay/). I received my Ph.D. from [Université Paris Cité](https://u-paris.fr) under the supervision of [Pierre Fraigniaud](https://www.irif.fr/~pierref/) and [Mikaël Rabie](https://www.irif.fr/~rabie/). Prior to that, I completed the Master's Program in Computer Science [MPRI](https://mpri-master.ens.fr/doku.php?id=start), and obtained my Bachelor's degree in Mathematics from [Hanoi National University of Education](https://english.hnue.edu.vn). This is my [CV](files/CV_Dec26.pdf).
 
 
 Research Interest
