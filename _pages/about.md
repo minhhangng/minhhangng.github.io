@@ -16,10 +16,15 @@ I am interested in distributed network computing, topology methods in distribute
 
 Publications
 ======
-1. Canadian Traveler Problems in temporal graphs, WG2025. [Arxiv](https://arxiv.org/pdf/2407.16491)
-2. Agreement Tasks in Fault-Prone Synchronous Networks of Arbitrary Structure, STACS2025. [Arxiv](https://arxiv.org/pdf/2410.21538)
-3. A Simple Lower Bound for Set Agreement in Dynamic Networks, SOSA2025. [Arxiv](https://arxiv.org/pdf/2501.07036)
-4. Forbidden Patterns in temporal graphs resulting from encounters in a corridor, SSS2023. [Arxiv](https://arxiv.org/pdf/2302.07666)
+1. Agreement Tasks in Fault-Prone Synchronous Networks of Arbitrary Structure. Pierre Fraigniaud, Minh Hang Nguyen, Ami Paz. STACS 2025. [arXiv](https://arxiv.org/abs/2410.21538)
+2. A Simple Lower Bound for Set Agreement in Dynamic Networks. Pierre Fraigniaud, Minh Hang Nguyen, Ami Paz. SOSA 2025. [arXiv](https://arxiv.org/abs/2501.07036)
+3. Canadian Traveller Problems in Temporal Graphs. Thomas Bellitto, Johanne Cohen, Bruno Escoffier, Minh Hang Nguyen, Mikaël Rabie. WG 2025. [arXiv](https://arxiv.org/abs/2407.16491)
+4. Forbidden Patterns in Temporal Graphs Resulting from Encounters in a Corridor. Mónika Csikós, Michel Habib, Minh Hang Nguyen, Mikaël Rabie, Laurent Viennot. Journal of Computer and System Sciences, 2025; conference version in SSS 2023. [arXiv](https://arxiv.org/abs/2302.07666)
+
+Preprints
+======
+1. Dynamic Edge Orientation via Random Walks: From Trees to Outerplanar Graphs and Beyond. Gabriel Marques Domingues, Minh Hang Nguyen, Shay Solomon. 2026. [arXiv](https://arxiv.org/abs/2608.24776)
+2. How to Color Temporal Graphs to Ensure Proper Transitions. Allen Ibiapina, Minh Hang Nguyen, Mikaël Rabie, Cléophée Robin. 2025. [arXiv](https://arxiv.org/abs/2505.10207)
 
 
 
