@@ -12,7 +12,7 @@ I am a postdoctoral fellow at [Tel Aviv University](https://www.tau.ac.il), work
 
 ## Research Interest
 
-I am interested in distributed network computing, topology methods in distributed computing, dynamic graph algorithms, and temporal graphs, .
+I am interested in distributed computing, topology methods in distributed computing, dynamic graph algorithms, and temporal graphs.
 
 ## Publications
 
