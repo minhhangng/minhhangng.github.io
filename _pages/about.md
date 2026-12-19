@@ -23,8 +23,9 @@ Publications
 
 Preprints
 ======
-1. Dynamic Edge Orientation via Random Walks: From Trees to Outerplanar Graphs and Beyond. Gabriel Marques Domingues, Minh Hang Nguyen, Shay Solomon. 2026. [arXiv](https://arxiv.org/abs/2608.24776)
-2. How to Color Temporal Graphs to Ensure Proper Transitions. Allen Ibiapina, Minh Hang Nguyen, Mikaël Rabie, Cléophée Robin. 2025. [arXiv](https://arxiv.org/abs/2505.10207)
+1. Dynamic Edge Orientation in Iterated Logarithmic Time. Gabriel Marques Domingues,  David Erman, Minh Hang Nguyen, Shay Solomon. 2026. [arXiv](https://arxiv.org/abs/2612.13679)
+2. Dynamic Edge Orientation via Random Walks: From Trees to Outerplanar Graphs and Beyond. Gabriel Marques Domingues, Minh Hang Nguyen, Shay Solomon. 2026. [arXiv](https://arxiv.org/abs/2608.24776)
+3. How to Color Temporal Graphs to Ensure Proper Transitions. Allen Ibiapina, Minh Hang Nguyen, Mikaël Rabie, Cléophée Robin. 2025. [arXiv](https://arxiv.org/abs/2505.10207)
 
 
 
