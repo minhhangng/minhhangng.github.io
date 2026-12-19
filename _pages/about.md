@@ -26,11 +26,15 @@ Forbidden Patterns in Temporal Graphs Resulting from Encounters in a Corridor. M
 
 Preprints
 ======
-Dynamic Edge Orientation in Iterated Logarithmic Time. Gabriel Marques Domingues,  David Erman, Minh Hang Nguyen, Shay Solomon. 2026. [arXiv](https://arxiv.org/abs/2612.13679)
+- **Dynamic Edge Orientation in Iterated Logarithmic Time**<br>
+  Gabriel Marques Domingues, David Erman, **Minh Hang Nguyen**, Shay Solomon<br>
+  *2026* · [arXiv](https://arxiv.org/abs/2612.13679)
 
-Dynamic Edge Orientation via Random Walks: From Trees to Outerplanar Graphs and Beyond. Gabriel Marques Domingues, Minh Hang Nguyen, Shay Solomon. 2026. [arXiv](https://arxiv.org/abs/2608.24776)
+- **Dynamic Edge Orientation via Random Walks: From Trees to Outerplanar Graphs and Beyond**<br>
+  Gabriel Marques Domingues, **Minh Hang Nguyen**, Shay Solomon<br>
+  *2026* · [arXiv](https://arxiv.org/abs/2608.24776)
 
-How to Color Temporal Graphs to Ensure Proper Transitions. Allen Ibiapina, Minh Hang Nguyen, Mikaël Rabie, Cléophée Robin. 2025. [arXiv](https://arxiv.org/abs/2505.10207)
-
-
+- **How to Color Temporal Graphs to Ensure Proper Transitions**<br>
+  Allen Ibiapina, **Minh Hang Nguyen**, Mikaël Rabie, Cléophée Robin<br>
+  *2025* · [arXiv](https://arxiv.org/abs/2505.10207)
 
