@@ -16,13 +16,21 @@ I am interested in distributed network computing, topology methods in distribute
 
 Publications
 ======
-Agreement Tasks in Fault-Prone Synchronous Networks of Arbitrary Structure. Pierre Fraigniaud, Minh Hang Nguyen, Ami Paz. STACS 2025. [arXiv](https://arxiv.org/abs/2410.21538)
+- **Agreement Tasks in Fault-Prone Synchronous Networks of Arbitrary Structure**<br>
+  Pierre Fraigniaud, **Minh Hang Nguyen**, Ami Paz<br>
+  *STACS 2025* · [arXiv](https://arxiv.org/abs/2410.21538)
 
-A Simple Lower Bound for Set Agreement in Dynamic Networks. Pierre Fraigniaud, Minh Hang Nguyen, Ami Paz. SOSA 2025. [arXiv](https://arxiv.org/abs/2501.07036)
+- **A Simple Lower Bound for Set Agreement in Dynamic Networks**<br>
+  Pierre Fraigniaud, **Minh Hang Nguyen**, Ami Paz<br>
+  *SOSA 2025* · [arXiv](https://arxiv.org/abs/2501.07036)
 
-Canadian Traveller Problems in Temporal Graphs. Thomas Bellitto, Johanne Cohen, Bruno Escoffier, Minh Hang Nguyen, Mikaël Rabie. WG 2025. [arXiv](https://arxiv.org/abs/2407.16491)
+- **Canadian Traveller Problems in Temporal Graphs**<br>
+  Thomas Bellitto, Johanne Cohen, Bruno Escoffier, **Minh Hang Nguyen**, Mikaël Rabie<br>
+  *WG 2025* · [arXiv](https://arxiv.org/abs/2407.16491)
 
-Forbidden Patterns in Temporal Graphs Resulting from Encounters in a Corridor. Mónika Csikós, Michel Habib, Minh Hang Nguyen, Mikaël Rabie, Laurent Viennot. Journal of Computer and System Sciences, 2025; conference version in SSS 2023. [arXiv](https://arxiv.org/abs/2302.07666)
+- **Forbidden Patterns in Temporal Graphs Resulting from Encounters in a Corridor**<br>
+  Mónika Csikós, Michel Habib, **Minh Hang Nguyen**, Mikaël Rabie, Laurent Viennot<br>
+  *Journal of Computer and System Sciences, 2025* (conference version in *SSS 2023*) · [arXiv](https://arxiv.org/abs/2302.07666)
 
 Preprints
 ======
