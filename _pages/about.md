@@ -11,11 +11,11 @@ I am a postdoctoral fellow at [Tel Aviv University](https://www.tau.ac.il), work
 
 
 ## Research Interest
-======
+
 I am interested in distributed network computing, topology methods in distributed computing, temporal graphs, and dynamic graph algorithms.
 
 ## Publications
-======
+
 - **Agreement Tasks in Fault-Prone Synchronous Networks of Arbitrary Structure**<br>
   Pierre Fraigniaud, Minh Hang Nguyen, Ami Paz<br>
   *STACS 2025* · [arXiv](https://arxiv.org/abs/2410.21538)
@@ -33,7 +33,7 @@ I am interested in distributed network computing, topology methods in distribute
   *Journal of Computer and System Sciences, 2025* (conference version in *SSS 2023*) · [arXiv](https://arxiv.org/abs/2302.07666)
 
 ## Preprints
-======
+
 - **Dynamic Edge Orientation in Iterated Logarithmic Time**<br>
   Gabriel Marques Domingues, David Erman, Minh Hang Nguyen, Shay Solomon<br>
   *2026* · [arXiv](https://arxiv.org/abs/2612.13679)
